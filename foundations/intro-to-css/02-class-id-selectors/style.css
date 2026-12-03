@@ -1,1 +1,21 @@
 /* Add CSS Styling */
+
+.odd-element {
+	background-color: #f0264280;
+	font-family: Verdana, "DejaVu Sans", sans-serif;
+}
+
+#second-element {
+	color: blue;
+	font-size: 36px;
+}
+
+#third-element {
+	font-size: 24px;
+}
+
+#fourth-element {
+	background-color: #26F04890;
+	font-size: 24px;
+	font-weight: bold;
+}
